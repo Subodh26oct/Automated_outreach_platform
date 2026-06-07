@@ -1,0 +1,36 @@
+<html>
+<body style="font-family: Arial, sans-serif; font-size: 15px; color: #222; max-width: 600px; line-height: 1.5;">
+  <p>Hi {{ first_name }},</p>
+
+  <p>
+    I came across {{ company_name }} and was genuinely impressed by what you're building.
+    {% if title %}As {{ title }}, I thought{% else %}I thought{% endif %} you'd be the right person to reach out to.
+  </p>
+
+  <p>
+    We're <strong>Caliver Team</strong> &mdash; we help sales teams automate their entire outreach pipeline,
+    from sourcing lookalike companies to sending personalized emails, with zero manual steps in between.
+  </p>
+
+  <p>
+    A lot of teams we work with were spending 3&ndash;4 hours a day on prospecting.
+    After using our pipeline, that dropped to under 10 minutes.
+  </p>
+
+  <p>
+    Would you be open to a quick 15-minute call this week to see if this is relevant for {{ company_name }}?
+    Happy to share a short demo if that's easier.
+  </p>
+
+  <p>
+    Best,<br>
+    <strong>{{ sender_name }}</strong><br>
+    {{ sender_email }}
+  </p>
+
+  <hr style="border: none; border-top: 1px solid #eee; margin: 20px 0;">
+  <p style="font-size: 12px; color: #888;">
+    If this isn't relevant for you, just reply and I'll make sure not to follow up.
+  </p>
+</body>
+</html>
