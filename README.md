@@ -115,8 +115,8 @@ Automated_outreach_platform/
 │   └── statistics.jpeg               # Brevo campaign statistics & metrics
 │
 ├── 📄 requirements.txt               # Python dependencies
-├── 📄 .env.example                   # Environment variable template
-└── 📄 .env                           # Local credentials (git-ignored)
+├── 📄 .env.example                   # python-dotenv environment template
+└── 📄 .env                           # Local credentials (python-dotenv, git-ignored)
 ```
 
 ---
@@ -259,13 +259,13 @@ cd Automated_outreach_platform
 pip install -r requirements.txt
 ```
 
-### 3. Configure Environment
+### 3. Configure Environment (python-dotenv)
 
 ```bash
 cp .env.example .env
 ```
 
-Edit `.env` with your credentials:
+Edit the `.env` file with your credentials (loaded automatically via `python-dotenv`):
 ```env
 CUFINDER_API_KEY=your_cufinder_api_key_here
 PROSPEO_API_KEY=your_prospeo_api_key_here
